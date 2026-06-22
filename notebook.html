@@ -9878,18 +9878,6 @@ Average-pooling égal à PyTorch : True
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0785168e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Analyse-critique-et-synth%C3%A8se-%E2%80%94-Partie-I">Analyse critique et synthèse — Partie I<a class="anchor-link" href="#Analyse-critique-et-synth%C3%A8se-%E2%80%94-Partie-I">¶</a></h2><p>Le meilleur modèle rechargé atteint un F1 pondéré de 0,9204 sur test, contre un F1 de validation maximal de 0,9825 avec Xavier. Cet écart rappelle qu'un unique découpage des données peut conduire à une estimation optimiste sur validation. Pour la classe maligne, la precision est de 0,93 et le recall de 0,86 ; le modèle produit donc peu de faux positifs, mais manque encore certaines tumeurs malignes.</p>
-<p>Le MLP reste pertinent pour ce dataset tabulaire réel : les 30 variables numériques normalisées permettent d'apprendre des relations non linéaires. Ses limites concernent la taille modeste de l'échantillon, la sensibilité au split et l'absence de modélisation explicite des corrélations entre variables. Une validation croisée renforcerait la robustesse de cette conclusion.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b8ff0061">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -10696,18 +10684,6 @@ Beam il a été &lt;unk&gt; .
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Interpr%C3%A9tation-%E2%80%94-Seq2Seq,-d%C3%A9codage-et-BLEU">Interprétation — Seq2Seq, décodage et BLEU<a class="anchor-link" href="#Interpr%C3%A9tation-%E2%80%94-Seq2Seq,-d%C3%A9codage-et-BLEU">¶</a></h3><p>La loss Seq2Seq diminue de 4,72 à 3,05 en six époques, ce qui montre que le modèle apprend des correspondances entre phrases sources et cibles. La qualité de traduction reste néanmoins faible : BLEU vaut 0,0163 sur 100 phrases de validation et les exemples contiennent fréquemment <code>&lt;unk&gt;</code>, des répétitions ou des formulations incomplètes.</p>
 <p>Le décodage glouton et le beam search produisent des phrases différentes, mais le beam search n'améliore pas systématiquement le sens. Il sélectionne la séquence la plus probable selon le modèle ; lorsque le modèle est peu précis, cette séquence peut rester incorrecte. Les principales limites sont le vocabulaire réduit, les 6 000 paires seulement, les six époques d'entraînement et l'absence de mécanisme d'attention.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1ff7cdf5">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Analyse-critique-et-synth%C3%A8se-%E2%80%94-Partie-I">Analyse critique et synthèse — Partie I<a class="anchor-link" href="#Analyse-critique-et-synth%C3%A8se-%E2%80%94-Partie-I">¶</a></h2><p>Le meilleur modèle rechargé atteint un F1 pondéré de 0,9204 sur test, contre un F1 de validation maximal de 0,9825 avec Xavier. Cet écart rappelle qu'un unique découpage des données peut conduire à une estimation optimiste sur validation. Pour la classe maligne, la precision est de 0,93 et le recall de 0,86 ; le modèle produit donc peu de faux positifs, mais manque encore certaines tumeurs malignes.</p>
-<p>Le MLP reste pertinent pour ce dataset tabulaire réel : les 30 variables numériques normalisées permettent d'apprendre des relations non linéaires. Ses limites concernent la taille modeste de l'échantillon, la sensibilité au split et l'absence de modélisation explicite des corrélations entre variables. Une validation croisée renforcerait la robustesse de cette conclusion.</p>
 </div>
 </div>
 </div>
